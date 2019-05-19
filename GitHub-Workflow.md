@@ -76,3 +76,7 @@ These are the labels we will use for our issues. The best way to understand thes
 
 ![](https://user-images.githubusercontent.com/25888097/57987621-12090a00-7a52-11e9-831a-fed1e54cbc08.png)
 
+## _TO DO_
+
+- issue templates
+- project board
