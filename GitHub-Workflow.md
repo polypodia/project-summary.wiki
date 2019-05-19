@@ -18,7 +18,7 @@ Your feature branch. Make Pull Requests from `dev/<feature> --> dev` once you ar
 
 > **never make any commits directly to `dev` or `master`!**
 
-Merging will be handed by @deconstructionalism
+Merging will be handed by [@deconstructionalism](https://github.com/deconstructionalism/)
 
 ### Workflow
 
