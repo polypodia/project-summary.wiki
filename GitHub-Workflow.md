@@ -79,4 +79,4 @@ These are the labels we will use for our issues. The best way to understand thes
 ## _TO DO_
 
 - issue templates
-- project board
+- project board usage
