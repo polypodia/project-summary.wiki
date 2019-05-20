@@ -10,9 +10,9 @@ Working, public-facing version of the app. `dev` is merged into `master` when th
 
 Stable development branch. Feature branches are merged into here.
 
-### `dev/<feature>` 
+### `dev-<feature>` 
 
-Your feature branch. Make Pull Requests from `dev/<feature> --> dev` once you are 
+Your feature branch. Make Pull Requests from `dev-<feature> --> dev` once you are 
 
 ## Feature Development and Merge Strategy
 
