@@ -1,4 +1,4 @@
-# GitHub Worlflow
+# GitHub Workflow
 
 ## Branches
 
@@ -28,7 +28,7 @@ Merging will be handed by [@deconstructionalism](https://github.com/deconstructi
 4. Make local feature branches of the format: `dev/<descriptive-feature-name>` or work on an existing feature branch. If you plan to work on an existing feature branch,  be sure to communicate with maintainer of that branch before you start
 5. Make regular and [descriptive commit messages](#commit-messages) 
 6. Push your feature branch regularly to avoid losing your work in case of hardware failure
-7. Once your feature branch is ready to be merged, submit a Pull Request from feauture branch to `dev`
+7. Once your feature branch is ready to be merged, submit a Pull Request from feature branch to `dev`
 8. Your commits will undergo a code review. You may be asked for revisions before your commits are merged
 9. If your feature is merged, everyone on the team should rebase the feature branches they are working on with `origin dev`
 
@@ -52,9 +52,9 @@ Merging will be handed by [@deconstructionalism](https://github.com/deconstructi
   for example:
 
   ```git
-  Fix race condtions with loader
+  Fix race conditions with loader
   
-  - switche to using Promise callbacks
+  - switched to using Promise callbacks
   - remove broken Generator code
   - fix code style
   - Close #24
@@ -78,5 +78,6 @@ These are the labels we will use for our issues. The best way to understand thes
 
 ## _TO DO_
 
-- issue templates
+- issue templates?
 - project board usage
+- code review process
