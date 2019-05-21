@@ -64,9 +64,9 @@ Merging will be handed by [@deconstructionalism](https://github.com/deconstructi
 
   - `@<username>` to reference a user
   - `\cc @<username>` to cc one or more users
-  - `#<Issue Number>` to reference an existing issue or existing pull request
-  - `#<organization / username>/<Issue Number>` to reference an existing issue or existing pull request in another repo
-  - `Close <issue number>` to automatically close and issue on merge`
+  - `#<Issue/PR Number>` to reference an existing issue or existing pull request
+  - `#<organization/username>/#<Issue/PR Number>` to reference an existing issue or existing pull request in another repo
+  - `Close #<issue number>` to automatically close and issue on merge`
 
 ## Issues
 
