@@ -25,7 +25,7 @@ Merging will be handed by [@deconstructionalism](https://github.com/deconstructi
 1. Clone the repo locally
 2. Checkout to `dev`
 3. To make any changes to code or content, first make an [issue with the appropriate labels](#issues) if it does not already exist
-4. Make local feature branches of the format: `dev/<descriptive-feature-name>` or work on an existing feature branch. If you plan to work on an existing feature branch,  be sure to communicate with maintainer of that branch before you start
+4. Make local feature branches of the format: `dev-<descriptive-feature-name>` or work on an existing feature branch. If you plan to work on an existing feature branch,  be sure to communicate with maintainer of that branch before you start
 5. Make regular and [descriptive commit messages](#commit-messages) 
 6. Push your feature branch regularly to avoid losing your work in case of hardware failure
 7. Once your feature branch is ready to be merged, submit a Pull Request from feature branch to `dev`
