@@ -1,11 +1,11 @@
 ## Repos
 
-*Project Repos*
+### Project Repos
 
 - [server](https://github.com/deconstructionalism/polypodia-internal-demo-server/invitations)
 - [client](https://github.com/deconstructionalism/polypodia-internal-demo-client/invitations)
 
-## Template Repos
+### Template Repos
 
 - [server template](https://github.com/deconstructionalism/interal-demo-client-template/invitations)
 - [client template](https://github.com/deconstructionalism/internal-demo-server-template/invitations)
